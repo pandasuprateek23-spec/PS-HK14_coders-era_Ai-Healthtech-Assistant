@@ -1,0 +1,59 @@
+# COPY-PASTE READY COMMANDS
+
+## FOR WINDOWS USERS:
+```
+Double-click this file: START.bat
+```
+
+Or type in Command Prompt:
+```cmd
+cd c:\Health tech
+start.bat
+```
+
+Or:
+```cmd
+cd c:\Health tech
+python verify_and_run.py
+```
+
+---
+
+## FOR MAC/LINUX USERS:
+```bash
+cd "c:\Health tech"
+chmod +x run_now.sh
+./run_now.sh
+```
+
+Or:
+```bash
+cd "c:\Health tech"
+python3 verify_and_run.py
+```
+
+---
+
+## THEN OPEN YOUR BROWSER:
+```
+http://localhost:5000
+```
+
+---
+
+## TO CHECK IF SYSTEM IS HEALTHY:
+```
+http://localhost:5000/health
+```
+
+---
+
+## TO STOP THE SERVER:
+Press: Ctrl+C in the terminal/command prompt
+
+---
+
+## THAT'S ALL YOU NEED TO DO!
+
+Your system is fully configured and ready to run.
+Just copy and paste one of the commands above and you're done! 🎉
